@@ -10,7 +10,7 @@ def matrixmul(a:list[list[int|float]],
 
     for i in range(rows_a):
         for j in range(cols_b):
-            for k in range(cols_a):
-                c[i][j] += a[i][k]*b[k][j]
-
+            for k in range(rows_b):
+                c[i][j] += b[k][j]*a[i][k]
+    
     return c
